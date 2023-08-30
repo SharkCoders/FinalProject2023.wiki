@@ -1,0 +1,50 @@
+_Daily 25/08_
+Conformación del equipo de trabajo, creación de la organización y del repositorio en GitHub con sus respectivas invitaciones.
+Definición de los roles de los miembros del equipo Scrum (Scrum master y Developer
+team). Documentado en la Wiki del Proyecto.
+Desarrollo del KanBan para distribución de tareas.
+
+_Daily 26/08_
+Comunicación de conocimientos/experiencia de cada miembro del equipo para reconocer FODA y aplicabilidad al proyecto.
+
+_Daily 27/08_
+Habilitación de un archivo compartido para sumar información y llevar el progreso del proyecto.
+
+_Daily 28/08_
+Creación de branches en el repositorio, primeras asignaciones de tareas.
+Primeros commit al repositorio (esqueletos de frontend y backend)
+Primer intento de establecer contenido de la web.
+Documento IEEE830 del proyecto (se suma a la documentación de GitHub, editable a medida que se vaya sumando información documentable)
+
+_Daily 29/08_
+Agendamos Sprint Planning. Creación de un calendario para futuras reuniones.
+
+_Sprint Planning_
+Nos reunimos por Meet 6 de los integrantes, se prepara esta minuta para comunicar los detalles a los ausentes.
+Explicación de los comandos de GitHub básicos y su uso explícito para comenzar el trabajo en branches. Acordamos desarrollo individual, revisión de un compañero y posterior merge a la rama develop.
+Explicación del uso y utilidad del kanban en GitHub. Explicación práctica de los issues. Para este viernes cada integrante tiene que tener un issue abierto con su aporte al proyecto. En los casos en que puede haber problemas, comunicarlo para buscar soluciones en equipo.
+Determinamos el producto: libros. 
+Determinamos el nombre de la página: MercadoLibro.
+Planteamos la necesidad de una API con información de libros. Sumado a las tareas por hacer.
+
+_Daily 30/08_
+_Daily 31/08_
+_Daily 01/09_
+_Daily 02/09_
+_Daily 03/09_
+_Daily 04/09_
+_Daily 05/09_
+_Daily 06/09_
+_Daily 07/09_
+_Daily 08/09_
+_Daily 09/09_
+_Daily 10/09_
+_Daily 11/09_
+_Daily 12/09_
+_Daily 13/09_
+_Daily 14/09_
+_Daily 15/09_
+_Daily 16/09_
+_Daily 17/09_
+
+_Sprint Review_
