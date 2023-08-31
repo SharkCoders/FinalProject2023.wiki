@@ -29,11 +29,14 @@ Planteamos la necesidad de una API con información de libros. Sumado a las tare
 
 _Daily 30/08_
 Se comunica la minuta del Sprint Planning, agendamos un meet con los integrantes ausentes y quien esté disponible y quiera sumarse, para el 31/08.
-Leonardo Plaza comparte opciones de Logo/favicon para agregar al proyecto. Nahir Ñañez comienza su issue con la login page.
+Leonardo Plaza comparte opciones de Logo/favicon para agregar al proyecto (issue). Nahir Ñañez comienza su issue con la login page.
 
 _Daily 31/08_
 Reforzamos los conceptos necesarios para el scrum del proyecto y sus diferentes instancias. Creación de una lista de comandos útiles. 
-Ivette Nobiltá comienza issue backend: modularidad.
+Ivette Nobiltá comienza issue backend: modularidad. Jorge Pegoraro comienza issue frontend: ¿quienes somos?.
+Reunión con los ausentes al meet anterior. Reforzamos conceptos de scrum y comandos de github para continuar con el maquetado de la web.
+Nahir Ñañez entrega su primer boceto, creación de Historia de Usuario #01.
+Votación de logo/favicon.
 
 _Daily 01/09_
 _Daily 02/09_
