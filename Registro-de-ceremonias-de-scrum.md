@@ -28,7 +28,13 @@ Determinamos el nombre de la página: MercadoLibro.
 Planteamos la necesidad de una API con información de libros. Sumado a las tareas por hacer.
 
 _Daily 30/08_
+Se comunica la minuta del Sprint Planning, agendamos un meet con los integrantes ausentes y quien esté disponible y quiera sumarse, para el 31/08.
+Leonardo Plaza comparte opciones de Logo/favicon para agregar al proyecto. Nahir Ñañez comienza su issue con la login page.
+
 _Daily 31/08_
+Reforzamos los conceptos necesarios para el scrum del proyecto y sus diferentes instancias. Creación de una lista de comandos útiles. 
+Ivette Nobiltá comienza issue backend: modularidad.
+
 _Daily 01/09_
 _Daily 02/09_
 _Daily 03/09_
