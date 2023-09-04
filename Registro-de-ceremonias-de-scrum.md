@@ -39,9 +39,17 @@ Nahir Ñañez entrega su primer boceto, creación de Historia de Usuario #01.
 Votación de logo/favicon.
 
 _Daily 01/09_
+Repasamos división de tasks, creación de issues. Asignación de tareas faltantes. 
+
 _Daily 02/09_
+Compañeros comparten el trabajo desarrollado durante el día (Elías, Jorge, Marcelo). Resolución del primer conflicto en la comunicación. Reforzamos goals de la primer semana de trabajo. 
+
 _Daily 03/09_
+Leonardo comienza con la corrección del trabajo de Nahir. Nahir se asigna la corrección del desarrollo de Analía.
+
 _Daily 04/09_
+Análisis de los tiempos de entrega y repaso de las tareas próximas. Asigno el diseño y realización del css a Pamela y Marcos. Para lo que solicito al resto del equipo que entreguen el maquetado html entre mañana y el miércoles y así realizar las correcciones necesarias. Nahir se ofrece para resolver dudas en el uso de GitHub.
+
 _Daily 05/09_
 _Daily 06/09_
 _Daily 07/09_
