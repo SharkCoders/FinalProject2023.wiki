@@ -1,1 +1,0 @@
-[Excel Historias de Usuario](https://docs.google.com/spreadsheets/d/1cBTiP4GmwzLjYac7NdaYJIeBUBSXZER5lEjVKZcc7kY/edit?usp=sharing)
