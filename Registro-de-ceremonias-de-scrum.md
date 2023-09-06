@@ -51,7 +51,12 @@ _Daily 04/09_
 Análisis de los tiempos de entrega y repaso de las tareas próximas. Asigno el diseño y realización del css a Pamela y Marcos. Para lo que solicito al resto del equipo que entreguen el maquetado html entre mañana y el miércoles y así realizar las correcciones necesarias. Nahir se ofrece para resolver dudas en el uso de GitHub.
 
 _Daily 05/09_
+Entregas y correcciones de los primeros archivos HTML. El compañero Marcos Portela decidió no continuar con la tecnicatura. Establecemos la próxima reunión para este viernes 8/09. Pamela suma su archivo con Historias de Usuario que nos ayudan a planificar las próximas tareas a desarrollar.
+
 _Daily 06/09_
+Merge de las ramas personales a la develop para crear un diseño único y responsive. Planificación de las próximas tasks. Posible distribución de trabajo.
+Asignación de desarrollo CSS a Pamela. Cierre de issues de Leonardo, Nahir y Jorge, tareas completadas.
+
 _Daily 07/09_
 _Daily 08/09_
 _Daily 09/09_
