@@ -9,5 +9,4 @@
 | Ponce Pamela Grisel            | pame1ponce@gmail.com         | 1pame            | Developer   |
 | Ñañez Nahir Nicolás            | nahir1009@gmail.com          | nahir1009        | Developer   |
 | Nobiltá Ivette Jael            | nobiltaivette@gmail.com      | IvetteJN         | Scrum Master|
-| Portela Marcos                 | marcosportela@msn.com        | marcosportela-git| Developer   |
 | Plaza Leonardo                 | leopladom@gmail.com          | Leopladom        | Developer   |
