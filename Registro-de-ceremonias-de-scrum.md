@@ -58,7 +58,7 @@ Merge de las ramas personales a la develop para crear un diseño único y respon
 Asignación de desarrollo CSS a Pamela. Cierre de issues de Leonardo, Nahir y Jorge, tareas completadas.
 
 _Daily 07/09_
-Merge de las ramas personales a la develop. Cierre de issues de Analía, Elías y Marcelo, tareas completadas. Asignación de JS: filtro de búsqueda por categoría a Analía. Asignación de JS: barra de búsqueda a Elías. Asignación de sumar información recabada a las cards estáticas del template de producto a Leonardo. Nahir comienza con el CRUD para administrador. Leonardo comienza con la base de datos para el CRUD del administrador.
+Merge de las ramas personales a la develop. Cierre de issues de Analía, Elías y Marcelo, tareas completadas. Asignación de JS: filtro de búsqueda por categoría a Analía. Asignación de JS: barra de búsqueda a Elías. Asignación de sumar información recabada a las cards estáticas del template de producto a Leonardo. Nahir comienza con el CRUD para administrador. Leonardo comienza con la base de datos para el CRUD del usuario.
 
 _Daily 08/09_
 _Daily 09/09_
