@@ -61,9 +61,16 @@ _Daily 07/09_
 Merge de las ramas personales a la develop. Cierre de issues de Analía, Elías y Marcelo, tareas completadas. Asignación de JS: filtro de búsqueda por categoría a Analía. Asignación de JS: barra de búsqueda a Elías. Asignación de sumar información recabada a las cards estáticas del template de producto a Leonardo. Nahir comienza con el CRUD para administrador. Leonardo comienza con la base de datos para el CRUD del usuario.
 
 _Daily 08/09_
+Sin novedades. Todos trabajan en sus asignaciones.
+
 _Daily 09/09_
+Meet de aproximadamente 40minutos: cada uno comentó el estado de sus tasks, las dificultades, se evacuaron dudas en equipo. Nuevas asignaciones para quienes ya habían entregado las primeras. Asistencia perfecta. Por problemas de conexión quedó pendiente evacuar dudas con respecto al uso correcto de GitHub.
+
 _Daily 10/09_
+Envío archivo con capturas de pantalla y lista de comandos para el uso de GitHub.
+
 _Daily 11/09_
+Feedback del trabajo realizado por Pamela con las historias de usuario. Trabajamos en equipo Jorge e Ivette para el desarrollo de la base de datos dinámica de libros, tuvimos fallos en la conexión, queda pendiente de revisión para mañana. 
 _Daily 12/09_
 _Daily 13/09_
 _Daily 14/09_
