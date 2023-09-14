@@ -71,10 +71,18 @@ Envío archivo con capturas de pantalla y lista de comandos para el uso de GitHu
 
 _Daily 11/09_
 Feedback del trabajo realizado por Pamela con las historias de usuario. Trabajamos en equipo Jorge e Ivette para el desarrollo de la base de datos dinámica de libros, tuvimos fallos en la conexión, queda pendiente de revisión para mañana. 
+
 _Daily 12/09_
+Resolución de problemas con GitHub. Registro de avances. 
+
 _Daily 13/09_
+Organización de archivos, devoluciones de desarrollos entregados. Repaso de tareas faltantes.
+
 _Daily 14/09_
+Círculo de correcciones activo. Devoluciones en proceso. Posible desarrollo de nuevas historias de usuario.
+
 _Daily 15/09_
+
 _Daily 16/09_
 _Daily 17/09_
 
