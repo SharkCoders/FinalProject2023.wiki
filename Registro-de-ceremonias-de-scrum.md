@@ -82,8 +82,11 @@ _Daily 14/09_
 Círculo de correcciones activo. Devoluciones en proceso. Posible desarrollo de nuevas historias de usuario.
 
 _Daily 15/09_
+Conflictos por asignaciones no terminadas. Considero que el motivo del conflicto fue un poco la falta de comunicación. Se hicieron cambios de asignaciones, replanteamos fecha de entrega. Masivo cierre de issues por entrega de desarrollos. Planteo de posibles mejoras para el próximo sprint, tanto de desarrollo como de equipo.
 
 _Daily 16/09_
+Revisión de archivos, devolución de issues cerrados, actualización del kanban. Solicito las entregas que faltan.
+
 _Daily 17/09_
 
 _Sprint Review_
