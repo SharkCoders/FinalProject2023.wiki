@@ -88,5 +88,15 @@ _Daily 16/09_
 Revisión de archivos, devolución de issues cerrados, actualización del kanban. Solicito las entregas que faltan.
 
 _Daily 17/09_
+Controlamos el estado de las tasks y reasignamos tareas. Actualización kanban. 
+
+_Daily 18/09_
+Reprogramamos la entrega. Programamos meet para el miércoles 20/09.
+
+_Daily 19/09_
+Resolución de dudas, entrega de las últimas tasks referentes a este primer sprint. Revisión de la rúbrica de valoración. Se borró el kanban del proyecto y lo recuperamos, realizamos backup de todo lo resuelto hasta el momento.
+
+-Daily 20/09_
+En el meet hicimos una revisión del backlog, las últimas tres tareas son FRONTEND: responsive, registrar lo correspondiente al milestone y subir el documento IEEE. Planteamos una posible entrega para el viernes. Resolución de dudas específicas sobre estas últimas tareas. Último registro de scrum referente a este sprint.
 
 _Sprint Review_
