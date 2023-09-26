@@ -99,4 +99,14 @@ Resolución de dudas, entrega de las últimas tasks referentes a este primer spr
 -Daily 20/09_
 En el meet hicimos una revisión del backlog, las últimas tres tareas son FRONTEND: responsive, registrar lo correspondiente al milestone y subir el documento IEEE. Planteamos una posible entrega para el viernes. Resolución de dudas específicas sobre estas últimas tareas. Último registro de scrum referente a este sprint.
 
+_Sprint 1 Retrospective_
+En proceso
+
+_Daily 26/09_
+A partir del encuentro obligatorio del 25/09 y resolución de algunas dudas sobre la continuación del proyecto, en espera de la corrección del primer Sprint, continuamos con los requerimientos del segundo Sprint. Diseño una encuesta anónima para conocer en profundidad las devoluciones con respecto al trabajo del primer Sprint, para lograr una retrospective sincera que nos ayude a mejorar y evolucionar como equipo de trabajo. 
+Integro los nuevos requerimientos como nuevas tasks al proyecto kanban del repositorio. Se crean nuevos issues, todos los miembros del equipo eligen su actividad y la colocan en la columna In Progress.
+Se planifica trabajar en estos desde hoy hasta el 10/10. Luego nos abocaremos a las correcciones sugeridas por los profesores. 
+
+_Daily 27/09_
+
 _Sprint Review_
