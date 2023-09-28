@@ -100,7 +100,35 @@ Resolución de dudas, entrega de las últimas tasks referentes a este primer spr
 En el meet hicimos una revisión del backlog, las últimas tres tareas son FRONTEND: responsive, registrar lo correspondiente al milestone y subir el documento IEEE. Planteamos una posible entrega para el viernes. Resolución de dudas específicas sobre estas últimas tareas. Último registro de scrum referente a este sprint.
 
 _Sprint 1 Retrospective_
-En proceso
+En la encuesta, consideré necesario reconocer los puntos fuertes y los débiles del equipo, por lo que analizamos, en primer lugar, lo que salió bien del primer sprint: La división de tareas,el compañerismo en cuanto ayudarnos mutuamente y el tiempo empleado. Llegamos a la fecha de entrega con algo funcional. La colaboración en equipo, ya que el trabajar juntos de manera positiva, compartiendo información, ideas y soluciones, y aprovechando las fortalezas y habilidades de cada uno, fue la clave para la realización del proyecto. Se completaron las tareas a tiempo. La productividad, para realizar las tareas con antelación. Creo que el apoyo y liderazgo de una compañera sumado al apoyo y acompañamiento de algunos compañeros permitió llegar a cumplir con la tarea. 
+Se considera que haber llegado al objetivo de la entrega era lo más importante para el equipo en este punto. 
+
+Algo necesario para conformar un equipo de trabajo sólido es reconocer las cualidades del mismo, solicité que lo describieran con 3 adjetivos: Responsable, solidario y eficaz.
+Dividido, susceptible, funcional.
+Entusiasta, cooperativo, fortalecedor.
+Comprometido, heterogéneo, positivo.
+Orden, disciplina y seriedad.
+Proactivo, espontáneo, meticuloso.
+Colaborativo, comprometido, sacrificado.
+
+Llegando al punto de lo que no salió bien y se puede mejorar:
+Algunos compañeros no entendían de todo su tarea y eso ocupo más tiempo. Solución: propongo los issues con la información necesaria para el desarrollo, espero los tomen y evacuamos dudas en el momento.
+Necesitamos Más participación y compromiso. Solución: aumentar la motivación.
+En mi caso particular, me vi desfasada con el avance del proyecto por falta de conocimiento y experiencia en github. Lo que me generó inseguridad al momento de subir mi trabajo al repositorio. La practica sin duda hará que mejore en este aspecto y pueda contribuir de manera más eficiente. Solución: meet para practicar en vivo el uso de GitHub.
+Los tiempos para completar tareas son diferentes según las prioridades, con el calendario y las fechas se unifica el objetivo y vamos a mejorar estos puntos. Solución: mantenernos informados sobre el avance y recordar cada cierto tiempo los tiempos calendario.
+Las entregas, muchas horas de trabajo (personal) y también carecer conocimiento práctico en subir el material a GitHub. Lo afianzaría con más reuniones por meet. Solución: prácticas de GitHub
+Creo que podríamos haber tenido instancias donde se trabajen en temas en pequeños grupos e ir haciéndolo en vivo. Creo que no todos los compañeros mostraron empatía y solidaridad cuando era necesario. Solución: mejorar el trato entre compañeros, incentivar el trabajo en pequeños grupos.
+
+Las sugerencias del equipo:
+Tratar de asignarnos tareas que cada uno pueda lograr hacer de manera individual sin requerir mucha ayuda para optimizar al máximo el tiempo empleado.
+Si no hay deseo de colaboración, comunicarlo.
+Continuar trabajando como venimos haciendo, e implementar el habito de enviar un reporte individual (diario o semanal) del avance para generar un mayor compromiso personal en los miembros del equipo.
+Revisión del código en forma grupal
+Mejorar el uso de GitHub.
+Más reuniones por meet.
+Podemos trabajar en pequeños grupos e ir subiendo por etapas.
+
+Conclusión: a pesar del tiempo acotado para conocernos, logramos avances importantes e incluso la incorporación de conocimientos por aportes de compañeros. Podemos mejorar y reconocemos las falencias para poder lograrlo. En el próximo sprint observaremos los cambios y la aplicación de las sugerencias.
 
 _Daily 26/09_
 A partir del encuentro obligatorio del 25/09 y resolución de algunas dudas sobre la continuación del proyecto, en espera de la corrección del primer Sprint, continuamos con los requerimientos del segundo Sprint. Diseño una encuesta anónima para conocer en profundidad las devoluciones con respecto al trabajo del primer Sprint, para lograr una retrospective sincera que nos ayude a mejorar y evolucionar como equipo de trabajo. 
@@ -108,5 +136,9 @@ Integro los nuevos requerimientos como nuevas tasks al proyecto kanban del repos
 Se planifica trabajar en estos desde hoy hasta el 10/10. Luego nos abocaremos a las correcciones sugeridas por los profesores. 
 
 _Daily 27/09_
+Cierre de la encuesta para poder realizar el Sprint Retrospective. Comenzamos a trabajar en los issues elegidos.
+
+_Daily 28/09_
+
 
 _Sprint Review_
