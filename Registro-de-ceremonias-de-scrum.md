@@ -130,7 +130,7 @@ Podemos trabajar en pequeños grupos e ir subiendo por etapas.
 
 Conclusión: a pesar del tiempo acotado para conocernos, logramos avances importantes e incluso la incorporación de conocimientos por aportes de compañeros. Podemos mejorar y reconocemos las falencias para poder lograrlo. En el próximo sprint observaremos los cambios y la aplicación de las sugerencias.
 
-_Daily 26/09_
+_Sprint Planning 26/09_
 A partir del encuentro obligatorio del 25/09 y resolución de algunas dudas sobre la continuación del proyecto, en espera de la corrección del primer Sprint, continuamos con los requerimientos del segundo Sprint. Diseño una encuesta anónima para conocer en profundidad las devoluciones con respecto al trabajo del primer Sprint, para lograr una retrospective sincera que nos ayude a mejorar y evolucionar como equipo de trabajo. 
 Integro los nuevos requerimientos como nuevas tasks al proyecto kanban del repositorio. Se crean nuevos issues, todos los miembros del equipo eligen su actividad y la colocan en la columna In Progress.
 Se planifica trabajar en estos desde hoy hasta el 10/10. Luego nos abocaremos a las correcciones sugeridas por los profesores. 
@@ -139,6 +139,31 @@ _Daily 27/09_
 Cierre de la encuesta para poder realizar el Sprint Retrospective. Comenzamos a trabajar en los issues elegidos.
 
 _Daily 28/09_
+Continuamos con el trabajo según lo planteado en la planning y el nuevo calendario. 
 
+_Daily 29/09_
+Meet individual con compañero para resolver dudas del clonado del repositorio. Entrego la base de datos en formato localStorage para que las tareas que dependen de esa lectura puedan continuar su curso. 
+Recibimos la devolución del primer sprint y nos dejó muy motivados para esta segunda parte. Las correcciones son:
+**_Proyecto MERCADOLIBRO_**
+Me encanta el proyecto. Muy bien desarrollado el sprint 1. Los requerimientos fueron cumplidos. Muy buen trabajo al equipo.
+FRONT
+- Ordenar los archivos html de los Css. Crear una carpeta para darle orden a CSS
+Recomendaciones
+- Cambiar el tono de la fuente para que sea de lectura rápida, me costó enfocarme en ese texto. Tengo 2 monitores y el amarillo se ve muy distinto en ambos. 
+- Fijar el mismo tamaño a las tarjetas. Depende de la resolución. 
+BACK
+El diseño de la base de datos está muy bien realizado. Bien normalizada.
+El código de python se ejecuta correctamente y hay modularidad.
+Faltan definiciones de acuerdo al diagrama de clases que definieron, por ejemplo, las definiciones de usuarios, más allá que no tenían que estar desarrollados, sí definidos.
 
+_Daily 30/09_
+Surgieron dudas sobre una de las tasks del segundo sprint: Modelo de caso de uso de cada modularización (1 mínimo por CRUD). Tenemos tres módulos con CRUD, por lo que tres integrantes realizarán esta tarea individualmente. Investigamos y salvamos las dudas planteadas.
+
+_Daily 02/10_
+Nahir Ñañez entrega su trabajo. Para mejorar la práctica sugiero conectarnos 1 a 1 para subir el trabajo individual de la rama a la rama develop (desarrollo). Intento de resolución de dudas con Jorge Pegoraro.
+
+_Daily 03/10_
+Leonardo Plaza entrega su desarrollo, en revisión de estilo. Merge de la rama de Nahir con la develop, control de funcionalidades. Meet con Elias Oro por problemas con GitHub Desktop y archivos que se le borran. Resolución de dudas con Pamela Ponce sobre formulario. Enviamos dudas al foro.
+
+_Daily 04/10_
 _Sprint Review_
