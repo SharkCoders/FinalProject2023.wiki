@@ -166,4 +166,29 @@ _Daily 03/10_
 Leonardo Plaza entrega su desarrollo, en revisión de estilo. Merge de la rama de Nahir con la develop, control de funcionalidades. Meet con Elias Oro por problemas con GitHub Desktop y archivos que se le borran. Resolución de dudas con Pamela Ponce sobre formulario. Enviamos dudas al foro.
 
 _Daily 04/10_
+Sin novedades
+
+_Daily 05/10_
+Reexplicación para clonar repositorio. Propongo una opción diferente. Replanteo de fecha de entregas individuales: 15/10, aceptación grupal. 
+
+_Daily 06/10_
+Sin novedades.
+
+_Daily 07/10_
+Conflictos con una entrega. Explico detenidamente el funcionamiento del código y las posibles soluciones. Recuerdo la fecha de entregas individuales: 15/10. Creación del issue "correcciones", donde están enumeradas las correcciones propuestas por el profesor, a fin de ir trabajando sobre ellas los integrantes que no tienen más asignaciones y desean aumentar su participación. Explicación del concepto kanban y sus usos.
+
+_Daily 09/10_
+En el encuentro de hoy los profesores dejaron aclaraciones sobre algunos puntos del segundo sprint. Actualizamos en el grupo dichos puntos para su correcto desarrollo. 
+Comentamos las fechas de entrega, explicamos contenidos para el momento de la defensa final, planteamos posibles soluciones para los problemas de deploy en GitHub Pages.
+
+_Daily 10/10_
+Realizamos meet de otra materia, pero surgieron consultas de este trabajo. Evacuamos dudas específicas de desarrollo en JavaScript y el consumo de los datos desde el LocalStorage.
+
+_Daily 11/10_
+Comunico que me ausentaré por 4 días y que podré dar soporte durante todo el jueves 12. El martes 17 haría las revisiones pre entrega. De todas formas, quedan disponibles los compañeros que ya terminaron sus asignaciones y pueden dar soporte en estos días. Queda en posible meet 1:1 con compañera para resolver dudas antes de su entrega, jueves 12.
+Marcelo Molina realizó su entrega en su rama, hago merge a la develop.
+
+_Daily 12/10_
+Jorge Pegoraro me informa que ya hizo su entrega, hago merge a la develop para que quede disponible en la entrega final.
+
 _Sprint Review_
