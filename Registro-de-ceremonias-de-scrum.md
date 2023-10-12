@@ -185,7 +185,9 @@ _Daily 10/10_
 Realizamos meet de otra materia, pero surgieron consultas de este trabajo. Evacuamos dudas específicas de desarrollo en JavaScript y el consumo de los datos desde el LocalStorage.
 
 _Daily 11/10_
-Comunico que me ausentaré por 4 días y que podré dar soporte durante todo el jueves 12. El martes 17 haría las revisiones pre entrega. De todas formas, quedan disponibles los compañeros que ya terminaron sus asignaciones y pueden dar soporte en estos días. Queda en posible meet 1:1 con compañera para resolver dudas antes de su entrega, jueves 12.
+Comunico que me ausentaré por 4 días y que podré dar soporte durante todo el jueves 12. El martes 17 haría las revisiones pre entrega. De todas formas, quedan disponibles los compañeros que ya terminaron sus asignaciones y pueden dar soporte en estos días. 
+Resolvemos esperar hasta el 15/10 las entregas individuales, y en el caso de faltar alguna, determinarla como falta individual para que no afecte el trabajo grupal de los que si entregaron. Se ofreció soporte casi a diario. 
+Queda en posible meet 1:1 con compañera para resolver dudas antes de su entrega, jueves 12.
 Marcelo Molina realizó su entrega en su rama, hago merge a la develop.
 
 _Daily 12/10_
