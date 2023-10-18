@@ -193,4 +193,10 @@ Marcelo Molina realizó su entrega en su rama, hago merge a la develop.
 _Daily 12/10_
 Jorge Pegoraro me informa que ya hizo su entrega, hago merge a la develop para que quede disponible en la entrega final.
 
+_Daily 17/10_
+Retomamos las comunicaciones diarias. Consulto el estado de desarrollo de los 3 integrantes que faltan. Meet con dos de ellos. Resolvemos conflictos. El tercero informa entregar su código a última hora.
+
+_Daily 12/10_
+
+
 _Sprint Review_
