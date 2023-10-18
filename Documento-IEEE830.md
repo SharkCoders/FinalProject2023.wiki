@@ -2,4 +2,5 @@ La especificación de requisitos de software es una descripción completa del co
 
 A continuación, se adjunta el documento correspondiente a este proyecto.
 
-[ieee-830.docx.pdf](https://github.com/SharkCoders/FinalProject2023/files/12678371/ieee-830.docx.pdf)
+[IEEE-830.pdf](https://github.com/SharkCoders/FinalProject2023/files/13030777/IEEE-830.pdf)
+
