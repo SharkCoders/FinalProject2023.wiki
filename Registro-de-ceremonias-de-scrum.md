@@ -196,7 +196,13 @@ Jorge Pegoraro me informa que ya hizo su entrega, hago merge a la develop para q
 _Daily 17/10_
 Retomamos las comunicaciones diarias. Consulto el estado de desarrollo de los 3 integrantes que faltan. Meet con dos de ellos. Resolvemos conflictos. El tercero informa entregar su código a última hora.
 
-_Daily 12/10_
+_Daily 18/10_
+Meet para controlar dos entregas y subirlas a GitHub, concretamos el merge a la develop en las mismas reuniones. 
+Se presentaron conflictos en el equipo. Intento de resolución de conflictos en el equipo.
 
+_Daily 19/10_
+Asignación de tareas de las correcciones sugeridas por el profesor a Leonardo Plaza y Nahir Ñañez. Nahir entrega sus correcciones.
+
+_Daily 20/10_
 
 _Sprint Review_
