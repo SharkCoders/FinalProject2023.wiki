@@ -204,5 +204,6 @@ _Daily 19/10_
 Asignación de tareas de las correcciones sugeridas por el profesor a Leonardo Plaza y Nahir Ñañez. Nahir entrega sus correcciones.
 
 _Daily 20/10_
+Resolución del último issue: correcciones del primer sprint. Finalizamos las correcciones y verificaciones para realizar la entrega.
 
 _Sprint Review_
